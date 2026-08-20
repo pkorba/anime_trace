@@ -5,7 +5,7 @@ license: MIT
 modules:
   - anime_trace
 dependencies:
-  - pillow >= 11.2.1
+  - pillow >= 12.3.0
 main_class: AnimeTraceBot
 config: true
 extra-files:
