@@ -181,8 +181,8 @@ class AnimeTraceBot(Plugin):
         headers = {"User-Agent": "WhatsApp/2"}
         try:
             res = await self.http.head(media_url, headers=headers, raise_for_status=True)
-            content_type = res.content_type if res.content_type is not None else "unknown"
-            content_length = res.content_length if res.content_length is not None else 0
+            content_type = res.content_type or "unknown"
+            content_length = res.content_length or 0
         except ClientError as e:
             self.log.error(f"Connection failed during checks of image from external URL: {e}")
             raise ClientError(f"Connection to {media_url} failed.") from e
