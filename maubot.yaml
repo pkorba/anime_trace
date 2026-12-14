@@ -1,11 +1,11 @@
 maubot: 0.1.0
 id: com.github.pkorba.anime_trace
-version: 1.2.6
+version: 1.2.7
 license: MIT
 modules:
   - anime_trace
 dependencies:
-  - pillow >= 12.3.0
+  - pillow >= 13.0.0
 main_class: AnimeTraceBot
 config: true
 extra-files:
