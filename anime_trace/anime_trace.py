@@ -101,7 +101,7 @@ class AnimeTraceBot(Plugin):
         msg_data = await self._prepare_message_content(trace_json)
         message = await self._prepare_message(msg_data)
         if message:
-            await evt.reply(message)
+            await evt.reply(message, extra_content={"m.url_previews": []})
         else:
             await evt.reply("> Couldn't find an anime based on the provided screenshot/video.")
 
